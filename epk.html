@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPK — KOOHYAAR</title>
+  <meta name="description" content="Electronic Press Kit, copyable biographies, and technical rider for Koohyaar (Koohyar Habibi)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">KOOHYAAR</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+        menu
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation" data-nav>
+        <a href="works.html">works</a>
+        <a href="live.html">live</a>
+        <a href="about.html">about</a>
+        <a href="contact.html">contact</a>
+        <a href="epk.html" class="is-active">epk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="epk-col">
+      <h1 class="page-heading" style="margin-bottom: 14px;">Electronic Press Kit</h1>
+      <p class="prose-muted">
+        Koohyaar (Koohyar Habibi) &mdash; Toronto-based electro-acoustic composer, sound artist, and Barbat/Oud performer.
+      </p>
+
+      <div class="epk-actions no-print">
+        <button class="text-action" type="button" data-print>Print / Save PDF</button>
+        <a class="text-link" href="assets/hero-live.jpg" download="koohyaar-press-photo.jpg">Download press photo</a>
+        <a class="text-link" href="index.html">&larr; Home</a>
+      </div>
+
+      <img class="epk-photo" src="assets/hero-live.jpg" alt="Koohyaar live performance press photograph" width="1800" height="1200" />
+      <p class="mono">Toronto live documentation &middot; 1800 &times; 1200 JPG</p>
+
+      <!-- Biographies -->
+      <section class="epk-section">
+        <h2 class="epk-subhead">Biographies</h2>
+
+        <div class="bio-item">
+          <div class="bio-item-head">
+            <h3>Short Bio (100 Words)</h3>
+            <button class="text-action no-print" type="button" data-copy-target="#bio-short">copy</button>
+          </div>
+          <p id="bio-short">
+            Koohyaar (Koohyar Habibi) is a Toronto-based Iranian-Kurdish electro-acoustic composer, sound artist, and Barbat/Oud player whose work bridges experimental sound art and leftfield club tension. Pairing acoustic string resonance with custom Max/MSP signal processing and real-time TouchDesigner visuals, his performances probe melodic memory, microtonal intervals, and physical room acoustics. He is co-founder of the independent label and curatorial platform Secret Contact, has released work under XZR and SORB, and has presented live A/V sets across Toronto including Arraymusic, Nuit Blanche, and UKAI Projects, with support from the Canada Council for the Arts.
+          </p>
+        </div>
+
+        <div class="bio-item">
+          <div class="bio-item-head">
+            <h3>Curator Bio (200 Words)</h3>
+            <button class="text-action no-print" type="button" data-copy-target="#bio-curator">copy</button>
+          </div>
+          <p id="bio-curator">
+            Toronto-based Iranian-Kurdish composer and sound artist Koohyaar (Koohyar Habibi) builds electro-acoustic work that resists neat division between gallery sound art and underground electronic pressure. Working across plucked acoustic instruments (Barbat and fretless Oud), custom Max/MSP DSP instruments, hardware samplers, and real-time TouchDesigner projection, he treats electronic processing not as surface effect but as structural counterpoint to modal phrasing and resonant space. In performance, live audio and microtonal pitch-tracking data directly drive monochrome, high-contrast audiovisual architecture in real time rather than relying on pre-rendered video. Koohyaar is co-founder of Secret Contact, an independent Toronto record label and live series dedicated to experimental electronic music and spatial sound. His recorded output includes the Secret Contact catalog releases Truth As a Process (as XZR, 2025), Untitled (with Kasra Goodarznezhad as SORB, 2024), and the 5.1 surround audiovisual edition Iranian Rooftops: Grounds for Resistance (2024). Supported by the Canada Council for the Arts, he is currently developing Telesm (2027), a five-movement Barbat and computer-music album and spatial live premiere.
+          </p>
+        </div>
+      </section>
+
+      <!-- Technical Rig & Links -->
+      <section class="epk-section">
+        <h2 class="epk-subhead">Technical Rig &amp; Documentation</h2>
+
+        <div class="spec-rows">
+          <div class="spec-row">
+            <span class="spec-key">Acoustic Inputs</span>
+            <span class="spec-val">Fretless Oud, Barbat, &rsquo;62 Telecaster, Axiom MIDI controller.</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Sound Engine</span>
+            <span class="spec-val">Max 9 (<em>bach</em> / <em>cage</em>, <em>sfizz~</em>, FluCoMa microtonal pitch tracking) &rarr; IAC Bus 1 &amp; BlackHole 16ch &rarr; Ableton Live 12 + Elektron Octatrack.</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Visual System</span>
+            <span class="spec-val">TouchDesigner audio- and MIDI-reactive 3D point-cloud cinema engine at 60 fps (16:9 / 2.39:1 via HDMI or SDI).</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Stage Needs</span>
+            <span class="spec-val">Stereo DI/line feed (or quadraphonic stems on request), 1&times; instrument mic input, 1&times; 1080p HDMI/SDI projector feed.</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Live A/V Film</span>
+            <span class="spec-val"><a class="text-link" href="https://www.youtube.com/watch?v=755A88B2S3U" target="_blank" rel="noopener"><em>The Cost of Liberation</em> &mdash; Live at Array Space (23:35) &#8599;</a></span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Music Video</span>
+            <span class="spec-val"><a class="text-link" href="https://www.youtube.com/watch?v=i8EjAJeJ4VY" target="_blank" rel="noopener"><em>Terror Nation // VATAN</em> &#8599;</a></span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Releases</span>
+            <span class="spec-val">
+              <a class="text-link" href="https://xzrsound.bandcamp.com/album/truth-as-a-process" target="_blank" rel="noopener">Truth As a Process &#8599;</a>
+              &nbsp;&middot;&nbsp;
+              <a class="text-link" href="https://sorbsorb.bandcamp.com/album/untitled" target="_blank" rel="noopener">SORB Untitled &#8599;</a>
+              &nbsp;&middot;&nbsp;
+              <a class="text-link" href="https://secretcontact.bandcamp.com" target="_blank" rel="noopener">Secret Contact &#8599;</a>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking & Mobility -->
+      <section class="epk-section">
+        <h2 class="epk-subhead">Booking &amp; Mobility</h2>
+        <p class="touring-line">
+          Canadian travel funding available via Canada Council for the Arts &mdash; Arts Abroad (subject to formal invitation, 60+ days lead time).
+        </p>
+        <div class="contact-email-line" style="margin-bottom: 0;">
+          <a class="contact-email-big" href="mailto:koohyaarstudio@gmail.com">koohyaarstudio@gmail.com</a>
+          <button class="text-action no-print" type="button" data-copy="koohyaarstudio@gmail.com">copy</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
