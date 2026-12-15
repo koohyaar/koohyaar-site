@@ -54,8 +54,12 @@
   // 3. One-click copy buttons (data-copy="literal" or data-copy-target="#selector")
   async function copyText(text) {
     if (navigator.clipboard && window.isSecureContext) {
-      await navigator.clipboard.writeText(text);
-      return;
+      try {
+        await navigator.clipboard.writeText(text);
+        return;
+      } catch (_) {
+        // Fall back to execCommand when Clipboard API permission is restricted
+      }
     }
     const ta = document.createElement("textarea");
     ta.value = text;
